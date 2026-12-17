@@ -19,7 +19,7 @@
   "scripts": {
     "lint": "biome lint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "format:check": "prettier --check && echo \"Já tá tudo bonitinho no seu código!\"",
     "prepare": "husky"
   },
   "keywords": [],
